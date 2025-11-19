@@ -1,0 +1,11 @@
+# Временные файлы
+*.tmp
+*.temp
+*.log
+build/
+.vscode/
+*.class
+*.exe
+*.dll
+node_modules/
+.DS_Store
