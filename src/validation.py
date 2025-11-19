@@ -4,3 +4,6 @@ def validate_email(email):
 
 def validate_phone(phone):
     return len(phone) >= 10
+# Дополнительные функции валидации
+def validate_age(age):
+    return 0 <= age <= 150
